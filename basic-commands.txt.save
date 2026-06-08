@@ -1,0 +1,61 @@
+Command: pwd
+
+Purpose:
+Shows the current working directory.
+
+Syntax:
+pwd
+
+Example:
+pwd
+
+Output:
+/home/tanmay/linux-notes
+
+Command: ls
+
+Purpose:
+Lists files and folders in the current directory.
+
+Syntax:
+ls
+
+Example:
+ls
+
+Output:
+basic-commands.txt  file-management.txt
+
+Command: cd
+
+Purpose:
+Changes directory.
+
+Syntax:
+cd folder_name
+
+Example:
+cd linux-notes
+
+Command: mkdir
+
+Purpose:
+Creates a new directory (folder).
+
+Syntax:
+mkdir folder_name
+
+Example:
+mkdir practice
+
+Command: touch
+
+Purpose:
+Creates a new file.
+
+Syntax:
+touch file_name
+
+Example:
+touch notes.txt
+

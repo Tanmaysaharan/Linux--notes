@@ -1,0 +1,141 @@
+Command: pwd
+
+Purpose:
+Shows the current working directory.
+
+Syntax:
+pwd
+
+Example:
+pwd
+
+Output:
+/home/tanmay/linux-notes
+
+Command: ls
+
+Purpose:
+Lists files and folders in the current directory.
+
+Syntax:
+ls
+
+Example:
+ls
+
+Output:
+basic-commands.txt  file-management.txt
+
+
+Command: ls -la
+
+Purpose:
+Lists all files and folders, including hidden files, with detailed information.
+
+Syntax:
+ls -la
+
+Example:
+ls -la
+
+Output:
+Shows:
+- File and folder names
+- Permissions
+- Owner
+- Size
+- Date and time
+- Hidden files (starting with .)
+
+Example Output:
+drwxr-xr-x 2 user user 4096 Jun 8 linux-notes
+-rw-r--r-- 1 user user  120 Jun 8 basic-commands.txt
+-rw-r--r-- 1 user user  220 Jun 8 .bashrc
+
+
+
+Command: cd
+
+Purpose:
+Changes directory.
+
+Syntax:
+cd folder_name
+
+Example:
+cd linux-notes
+
+
+Command: cd ..
+
+Purpose:
+Moves to the parent directory (one folder back).
+
+Syntax:
+cd ..
+
+Example:
+
+Current Directory:
+/home/tanmay/linux-notes
+
+
+Command: mkdir
+
+Purpose:
+Creates a new directory (folder).
+
+Syntax:
+mkdir folder_name
+
+Example:
+mkdir practice
+
+
+
+Command: touch
+
+Purpose:
+Creates a new file.
+
+Syntax:
+touch file_name
+
+Example:
+touch notes.txt
+
+
+
+Command: cat
+
+Purpose:
+Displays the contents of a file.
+
+Syntax:
+cat file_name
+
+Example:
+cat basic-commands.txt
+
+Output:
+Shows everything written inside the file.
+
+
+
+Command: nano
+
+Purpose:
+Opens a text editor in the terminal to create or edit files.
+
+Syntax:
+nano file_name
+
+Example:
+nano basic-commands.txt
+
+Output:
+Opens the file so you can write or edit text.
+
+Useful Keys:
+Ctrl + O = Save
+Ctrl + X = Exit
