@@ -1,0 +1,29 @@
+System Information Commands
+
+whoami
+# Show current username
+
+hostname
+# Show computer name
+
+uname -a
+# Show Linux system information
+
+df -h
+# Show disk space usage
+
+free -h
+# Show RAM usage
+
+top
+# Show running processes (press q to exit)
+
+date
+# Show current date and time
+
+uptime
+# Show how long the system has been running
+
+history
+# Show previously used commands
+
