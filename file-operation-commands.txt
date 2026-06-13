@@ -1,0 +1,25 @@
+File Operation Commands:
+
+mkdir
+# Create folder
+
+touch
+# Create empty file
+
+cat
+# Display file contents
+
+nano
+# Open file for editing
+
+cp
+# Copy file
+
+mv
+# Move or rename file
+
+rm
+# Delete file
+
+clear
+# Clear terminal screen

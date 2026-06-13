@@ -1,0 +1,16 @@
+Navigation:
+
+pwd
+# Show current directory
+
+ls
+# List files and folders
+
+ls -la
+# Detailed list including hidden files
+
+cd
+# Change directory
+
+cd ..
+# Move to parent directory
