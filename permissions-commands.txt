@@ -1,0 +1,16 @@
+Permissions Commands
+
+ls -l
+# Show detailed file permissions
+
+ls -la
+# Show detailed permissions including hidden files
+
+chmod 755 file.txt
+# Change file permissions
+
+chmod +x script.sh
+# Make a file executable
+
+chmod -x script.sh
+# Remove executable permission
