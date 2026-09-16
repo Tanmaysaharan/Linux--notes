@@ -14,3 +14,6 @@ chmod +x script.sh
 
 chmod -x script.sh
 # Remove executable permission
+
+ls -a
+# Show hidden files such as .bashrc and .profile

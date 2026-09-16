@@ -1,3 +1,4 @@
+
 Navigation:
 
 pwd
@@ -14,3 +15,6 @@ cd
 
 cd ..
 # Move to parent directory
+
+find ~ -name "filename.txt"
+# Search for a file by name from the home directory
